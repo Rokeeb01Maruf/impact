@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "montserrat";
+    src: url('/font/Montserrat.ttf');
+}
+
+@font-face {
+    font-family: "fira";
+    src: url('/font/Fira.ttf');
+}
+
+@font-face {
+    font-family: "roboto";
+    src: url('/font/Roboto.ttf');
+}
+
+@theme {
+    --color-light: #fff4f9;
+    --font-montserrat: "montserrat";
+    --font-roboto: "roboto";
+    --font-fira: "fira";
+}
